@@ -1,0 +1,65 @@
+[1m[7m%[27m[1m[0m                                                                                                         [0m[27m[24m[J(base) paulhoang@MacBook-Air-2 cs300-workspace % [K[?2004h[200~./build/project3-credit-card-account/tests/project3_credit_card_account_tests[201~[7m./build/project3-credit-card-account/tests/project3_cred[7mi[7mt_card_account_tests[27m[K[A[28C[27m.[27m/[27mb[27mu[27mi[27ml[27md[27m/[27mp[27mr[27mo[27mj[27me[27mc[27mt[27m3[27m-[27mc[27mr[27me[27md[27mi[27mt[27m-[27mc[27ma[27mr[27md[27m-[27ma[27mc[27mc[27mo[27mu[27mn[27mt[27m/[27mt[27me[27ms[27mt[27ms[27m/[27mp[27mr[27mo[27mj[27me[27mc[27mt[27m3[27m_[27mc[27mr[27me[27mdi[27mt[27m_[27mc[27ma[27mr[27md[27m_[27ma[27mc[27mc[27mo[27mu[27mn[27mt[27m_[27mt[27me[27ms[27mt[27ms[?2004l
+Running main() from /Users/paulhoang/Desktop/School/BC-CS/Fall 26/CS300/cs300-workspace/build/_deps/googletest-src/googletest/src/gtest_main.cc
+[0;32m[==========] [mRunning 6 tests from 1 test suite.
+[0;32m[----------] [mGlobal test environment set-up.
+[0;32m[----------] [m6 tests from CreditCardAccountTest
+[0;32m[ RUN      ] [mCreditCardAccountTest.NewAccount
+[0;32m[       OK ] [mCreditCardAccountTest.NewAccount (0 ms)
+[0;32m[ RUN      ] [mCreditCardAccountTest.PurchaseIncreasesBalance
+[0;32m[       OK ] [mCreditCardAccountTest.PurchaseIncreasesBalance (0 ms)
+[0;32m[ RUN      ] [mCreditCardAccountTest.CreditDecreasesBalance
+[0;32m[       OK ] [mCreditCardAccountTest.CreditDecreasesBalance (0 ms)
+[0;32m[ RUN      ] [mCreditCardAccountTest.TransactionsStoring
+[0;32m[       OK ] [mCreditCardAccountTest.TransactionsStoring (0 ms)
+[0;32m[ RUN      ] [mCreditCardAccountTest.CopyConstructorMakesIndependentCopy
+[0;32m[       OK ] [mCreditCardAccountTest.CopyConstructorMakesIndependentCopy (0 ms)
+[0;32m[ RUN      ] [mCreditCardAccountTest.AssignmentOperatorMakesIndependentCopy
+[0;32m[       OK ] [mCreditCardAccountTest.AssignmentOperatorMakesIndependentCopy (0 ms)
+[0;32m[----------] [m6 tests from CreditCardAccountTest (0 ms total)
+
+[0;32m[----------] [mGlobal test environment tear-down
+[0;32m[==========] [m6 tests from 1 test suite ran. (0 ms total)
+[0;32m[  PASSED  ] [m6 tests.
+[1m[7m%[27m[1m[0m                                                                                                         [0m[27m[24m[J(base) paulhoang@MacBook-Air-2 cs300-workspace % [K[?2004h[200~./build/project3-credit-card-account/src/project3_credit_card_account_app[201~[7m./build/project3-credit-card-account/src/project3_credit[7m_[7mcard_account_app[27m[K[A[32C[27m.[27m/[27mb[27mu[27mi[27ml[27md[27m/[27mp[27mr[27mo[27mj[27me[27mc[27mt[27m3[27m-[27mc[27mr[27me[27md[27mi[27mt[27m-[27mc[27ma[27mr[27md[27m-[27ma[27mc[27mc[27mo[27mu[27mn[27mt[27m/[27ms[27mr[27mc[27m/[27mp[27mr[27mo[27mj[27me[27mc[27mt[27m3[27m_[27mc[27mr[27me[27md[27mi[27mt_[27mc[27ma[27mr[27md[27m_[27ma[27mc[27mc[27mo[27mu[27mn[27mt[27m_[27ma[27mp[27mp[?2004l
+Welcome to the <|> Intergalactic Shoppe Account Managment!
+
+Please enter the account holder name: Paul Hoang
+Please enter the account number: 123456789
+
+Would you like to make a PURCHASE or CREDIT? (p/c): P
+Please enter the transaction amount: 123.45
+Would you like to add another transaction? (y/n, Enter = n): n y
+
+Would you like to make a PURCHASE or CREDIT? (p/c): C c p
+Please enter the transaction amount: 345.67
+Would you like to add another transaction? (y/n, Enter = n): y
+
+Would you like to make a PURCHASE or CREDIT? (p/c): C
+Please enter the transaction amount: 4567 .78
+Would you like to add another transaction? (y/n, Enter = n): y
+
+Would you like to make a PURCHASE or CREDIT? (p/c): c
+Please enter the transaction amount: 567.89
+Would you like to add another transaction? (y/n, Enter = n): y
+
+Would you like to make a PURCHASE or CREDIT? (p/c): p
+Please enter the transaction amount: 1234.56  56
+Would you like to add another transaction? (y/n, Enter = n): n
+
+Number of transactions: 5
+Number of purchases: 3
+Number of credits: 2
+Total purchase amount: <|>1703.68
+Total credit amount: >|<1024.67
+Current account balance: <> 679.01
+Would you like to view the transaction list? (y/n, Enter = n): y
+
+Transaction list:
+1. Purchase : <|> 1234.56
+2. Credit : >|< 567.89
+3. Credit : >|< 456.78
+4. Purchase : <|> 345.67
+5. Purchase : <|> 123.45
+Would you like to run the program again? (y/n, Enter = n): n
+Thank you for your patronage with <|>!
+

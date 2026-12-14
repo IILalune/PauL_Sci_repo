@@ -1,0 +1,7 @@
+<configuration>
+    <db>
+        <dbName>college</dbName>
+        <user>root</user>
+        <password>What1sthePassw0rd?</password>
+    </db>
+</configuration>

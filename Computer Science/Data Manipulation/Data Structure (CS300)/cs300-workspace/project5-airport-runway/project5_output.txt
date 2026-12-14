@@ -1,0 +1,39 @@
+Test project /Users/paulhoang/Desktop/School/BC-CS/Fall 26/CS300/cs300-workspace/build
+      Start 36: ArrayQueueTest.NewQueueIsEmpty
+ 1/14 Test #36: ArrayQueueTest.NewQueueIsEmpty .............................   Passed    0.01 sec
+      Start 37: ArrayQueueTest.EnqueueAndDequeueUseFirstInFirstOutOrder
+ 2/14 Test #37: ArrayQueueTest.EnqueueAndDequeueUseFirstInFirstOutOrder ....   Passed    0.00 sec
+      Start 38: ArrayQueueTest.PeekDoesNotRemoveTheFrontItem
+ 3/14 Test #38: ArrayQueueTest.PeekDoesNotRemoveTheFrontItem ...............   Passed    0.00 sec
+      Start 39: ArrayQueueTest.PeekOnEmptyQueueThrows
+ 4/14 Test #39: ArrayQueueTest.PeekOnEmptyQueueThrows ......................   Passed    0.00 sec
+      Start 40: ArrayQueueTest.DequeueOnEmptyQueueThrows
+ 5/14 Test #40: ArrayQueueTest.DequeueOnEmptyQueueThrows ...................   Passed    0.00 sec
+      Start 41: ArrayQueueTest.ClearRemovesAllItems
+ 6/14 Test #41: ArrayQueueTest.ClearRemovesAllItems ........................   Passed    0.00 sec
+      Start 42: ArrayQueueTest.KeepsOrderWhenItWrapsAround
+ 7/14 Test #42: ArrayQueueTest.KeepsOrderWhenItWrapsAround .................   Passed    0.00 sec
+      Start 43: ArrayQueueTest.GrowsWhileWrapped
+ 8/14 Test #43: ArrayQueueTest.GrowsWhileWrapped ...........................   Passed    0.00 sec
+      Start 44: AirportTest.LandingHasPriorityOverEarlierTakeoff
+ 9/14 Test #44: AirportTest.LandingHasPriorityOverEarlierTakeoff ...........   Passed    0.01 sec
+      Start 45: AirportTest.FlightsInTheSameQueueUseFirstInFirstOutOrder
+10/14 Test #45: AirportTest.FlightsInTheSameQueueUseFirstInFirstOutOrder ...   Passed    0.00 sec
+      Start 46: AirportTest.TakeoffsProceedWhenNoLandingFlightsWait
+11/14 Test #46: AirportTest.TakeoffsProceedWhenNoLandingFlightsWait ........   Passed    0.00 sec
+      Start 47: AirportTest.NewLandingHasPriorityOverWaitingTakeoffs
+12/14 Test #47: AirportTest.NewLandingHasPriorityOverWaitingTakeoffs .......   Passed    0.00 sec
+      Start 48: AirportTest.CountsAndIdleStateAreCorrect
+13/14 Test #48: AirportTest.CountsAndIdleStateAreCorrect ...................   Passed    0.00 sec
+      Start 49: AirportTest.ProcessNextOnIdleAirportThrows
+14/14 Test #49: AirportTest.ProcessNextOnIdleAirportThrows .................   Passed    0.00 sec
+
+100% tests passed out of 14
+
+Total Test time (real) =   0.06 sec
+Flight UA7 lands.
+Flight AS3 lands.
+Flight B6 lands.
+Flight AA10 takes off.
+Flight DL22 takes off.
+Flight WN5 takes off.

@@ -1,0 +1,11 @@
+Indexed 20 documents with 573 distinct words.
+Hash table: 797 buckets, load factor 0.72, longest chain 4.
+Query "hash table": 4 documents
+  15_map.txt
+  16_hash_functions.txt
+  17_collisions.txt
+  18_load_factor_and_rehashing.txt
+Query "stack queue": 2 documents
+  01_abstract_data_types.txt
+  07_list.txt
+Query "zebra": 0 documents
