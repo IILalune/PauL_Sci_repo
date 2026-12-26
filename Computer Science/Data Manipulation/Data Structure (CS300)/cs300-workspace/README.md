@@ -1,5 +1,7 @@
 # CS300 course workspace
 
+Course was taught by Dr.Pedrito maynard-zhang
+
 One CMake configure covers every assignment for the quarter. Each assignment
 is its own subdirectory, with its own `src/` and `tests/`:
 
