@@ -1,5 +1,4 @@
-A collection of personal science course works by PauL
-
+A collection of personal science courses
 Open-source works with restricted distribution. Please only use for the purpose of self-guide and referennces, not for institutional use.  
 
 
